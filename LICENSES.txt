@@ -1,0 +1,176 @@
+尾班叮叮　LAST TRAM
+銅鑼灣雨夜 · 原創單人遊戲
+
+V23 序章《兩聲鐘》
+2032 年事件、人物和緊急廣播均屬虛構。室內、模型電車、動作編排、
+剪接及混音在本專案內製作。喪屍吼叫、行人尖叫和濕地跑步聲以 Sound 生成，
+按追逐動作剪接，在東大堂加上室內回音。配樂《黑雨下的尾班車》由 Suno v6-mini 生成，
+經剪輯及混音。此曲使用 Free 方案，只供個人非商業用途。
+https://suno.com/terms
+粵語配音由 elevenlabs.io 的 Eleven v4
+合成。廣播播音員用 Cathy，文伯用 Ming，陳謙用 Conrad。
+此版本按非商業用途製作。如分享，請在標題保留 elevenlabs.io。
+遊戲內已包含混音，不會錄取玩家聲音。銅鑼灣及人物使用下述遊戲素材。
+V23 的男性阿謙、其他演出角色的面部原圖和主選單插畫以 OpenAI ImageGen 製作。
+角色網格、服裝、髮束、手指及動作在 Blender 與遊戲引擎內製作。
+https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform
+
+《第三聲》車廂插曲
+120 號電車的虛構插曲及第四關站內廣播取材自本專案。車廂和站內廣播使用 Windows 香港粵語 Tracy 語音。
+主選單的血跡字標只用於遊戲介面。電影保留原片名、粵語原聲及配樂，畫面使用繁體書面語字幕。
+
+街道及軌道
+© OpenStreetMap contributors. Contains information from OpenStreetMap,
+made available under the Open Database License 1.0 by the OpenStreetMap
+Foundation. Street extracts are supplied in src/data/rail.json and src/data/lanes.json.
+The chapter route coordinates are supplied in campaign/chapters.js. See map-data.zip in the web edition.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Regional OpenStreetMap extract via Geofabrik
+https://download.geofabrik.de/asia/china/hong-kong.html
+
+樓宇及車站
+Map from Lands Department.
+香港特別行政區政府地政總署及空間數據共享平台
+樓宇、港鐵站室內地圖。地圖按原樣提供，遊戲場景經過簡化及改動。
+https://portal.csdi.gov.hk/csdi-webpage/doc/TNC
+https://portal.csdi.gov.hk/csdi-webpage/apidoc/3d-indoor-mtr-station-map
+
+交通圖層
+運輸署《輔助交通設備圖（第二代）》經 DATA.GOV.HK 提供。
+Traffic Aids Drawings v2, Transport Department via DATA.GOV.HK.
+https://data.gov.hk/tc-data/dataset/hk-td-tis_16-traffic-aids-drawings-v2
+https://data.gov.hk/en/terms-and-conditions
+路政署《街名牌》地面點位經空間數據共享平台提供。
+Street Name Plate, Highways Department via CSDI.
+https://portal.csdi.gov.hk/csdi-webpage/dataset/hyd_rcd_1632211119955_31211
+路政署《進水渠蓋》點位經空間數據共享平台提供，遊戲按路緣位置作出調整。
+Gully Grating, Highways Department via CSDI. Locations adapted to the game kerbs.
+https://portal.csdi.gov.hk/csdi-webpage/dataset/hyd_rcd_1632358819546_92952
+斜路、行人欄杆、進水渠蓋外形參考路政署標準圖 H 1117B、H 2135C 及 H 3118C。
+https://www.hyd.gov.hk/en/technical_references/standard_drawings/hyd_standard_drawings/doc/section_1/pdf/h1117b.pdf
+https://www.hyd.gov.hk/en/technical_references/standard_drawings/hyd_standard_drawings/doc/section_2/pdf/h2135c.pdf
+https://www.hyd.gov.hk/en/technical_references/standard_drawings/hyd_standard_drawings/doc/section_3/pdf/h3118c.pdf
+街名牌設計參考路政署標準圖 H 2206D 及 H 2207。
+https://www.hyd.gov.hk/en/technical_references/standard_drawings/hyd_standard_drawings/doc/section_2/pdf/h2206d.pdf
+https://www.hyd.gov.hk/en/technical_references/standard_drawings/hyd_standard_drawings/doc/section_2/pdf/h2207.pdf
+
+香港特別行政區政府及相關機構擁有上述政府資料及其複製本的知識產權。
+資料按原樣提供。政府及相關機構不保證其完整性、準確性或適用性，
+亦不就使用或倚賴資料而引致的損失負責。遊戲作了藝術及玩法上的改動，
+道路、車站通行範圍、指示、交通燈及行車安排只供遊戲使用。
+The Government of the Hong Kong Special Administrative Region and relevant
+organisations own the intellectual property rights in their data and copies.
+The data is supplied as is without warranty as to accuracy, completeness or
+fitness. Neither the Government nor the relevant organisations is responsible
+for loss arising from use of or reliance on the data. Adapted for fiction.
+
+美術
+CC0 textures via Poly Haven
+https://polyhaven.com/a/asphalt_01
+https://polyhaven.com/a/concrete_wall_007
+https://polyhaven.com/license
+角色和街道模型為本專案製作。選單封面、標題及部分貼圖使用內建 Image Gen。
+遊戲並非任何商場、店舖、政府部門、交通機構或地圖供應商的官方作品。
+
+真人動作捕捉 / Motion capture
+Carnegie Mellon University Graphics Lab, CMU Motion Capture Database
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+MotionBuilder BVH conversion by Bruce Hahne, 2010. Mirror by una-dinosauria.
+https://github.com/una-dinosauria/cmu-mocap
+https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/READMEFIRST.txt
+Adapted excerpts of 09_03, 09_07, 16_35, 56_02, 76_01, 79_01, 104_41, 120_22 and 124_07.
+
+私家車模型 / Private cars
+The following geometry has been adapted under Creative Commons Attribution 4.0.
+https://creativecommons.org/licenses/by/4.0/
+We simplified and rescaled these meshes in Blender, replaced the materials, fitted HK plates and added crash damage in the game. The artists and manufacturers do not endorse this game.
+Tesla 2018 Model 3 by Ameer Studio (uchiha.321abc)
+https://sketchfab.com/3d-models/tesla-2018-model-3-5ef9b845aaf44203b6d04e2c677e444f
+GLB via https://github.com/jamesalmeida/Tesla-Infotainment/tree/main/public/car-models
+Mazda 3 by dakshrajput2020
+https://sketchfab.com/3d-models/mazda-3-8655b41265824913b45612cdd85090aa
+2018 Suzuki Jimny 4All by tonielpro520
+https://sketchfab.com/3d-models/2018-suzuki-jimny-4all-50b435c5d7a84abf8d7754cb92c96c4c
+Honda Jazz 2016 by raydisain (yahuu)
+https://sketchfab.com/3d-models/honda-jazz-2016-41fca98c02594f83987041718162ef14
+Toyota Alphard III 2015 by Nieve5677 (niev)
+https://sketchfab.com/3d-models/toyota-alphard-iii-2015-c3b0c9b6363945e0b27d020404198b0f
+BMW 320i GT 2015 (NO INTERIOR) by PyongRacer
+https://sketchfab.com/3d-models/bmw-320i-gt-2015-no-interior-7094714a717b46a9a628e43f524327d6
+Honda civic by Aldios
+https://sketchfab.com/3d-models/honda-civic-ff844e296f214e709c0d0691d031c68b
+Mazda 3, BMW and Honda Civic geometry via Objaverse (Deitke et al., 2022).
+https://huggingface.co/datasets/allenai/objaverse
+Database under ODC-By v1.0 https://opendatacommons.org/licenses/by/1-0/
+
+
+three
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+fflate
+MIT License
+
+Copyright (c) 2023 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+qrcode-generator
+The MIT License
+
+Copyright (c) 2009 Kazuhiko Arase
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
